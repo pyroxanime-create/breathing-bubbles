@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Breathing Bubbles</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="scene" aria-label="Breathing Bubbles">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="orb orb-4"></div>
+      <div class="ripple ripple-1"></div>
+      <div class="ripple ripple-2"></div>
+      <div class="sparkle sparkle-1"></div>
+      <div class="sparkle sparkle-2"></div>
+      <div class="sparkle sparkle-3"></div>
+      <div class="sparkle sparkle-4"></div>
+      <div class="sparkle sparkle-5"></div>
+      <div class="dot-group dot-group-1"></div>
+      <div class="dot-group dot-group-2"></div>
+      <div class="dot-group dot-group-3"></div>
+
+      <section class="card" id="card">
+        <div class="card-header">
+          <div class="title">Breathing Bubbles</div>
+          <div class="subtitle">Flow & calm</div>
+          <div class="status" id="status">Inhale</div>
+          <div class="score" id="score">Score 0</div>
+        </div>
+
+        <div class="breath-rings" id="breathRings" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="pulse"></span>
+          <div class="pop-bubbles">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+
+        <div class="card-footer">
+          <button class="pill indicator" id="inhaleBtn" type="button" disabled>Inhale</button>
+          <button class="pill indicator" id="exhaleBtn" type="button" disabled>Exhale</button>
+          <button class="pill" id="pauseBtn" type="button">Pause</button>
+        </div>
+      </section>
+
+      <div class="hint" id="hint">Tap POP before exhale to score.</div>
+      <div class="pause-overlay" id="pauseOverlay" aria-hidden="true">
+        <div class="pause-card" role="dialog" aria-modal="true" aria-labelledby="pauseTitle">
+          <div class="pause-title" id="pauseTitle">Paused</div>
+          <div class="pause-text">Take a breath. Tap to continue.</div>
+          <button class="pill pause-pill" id="resumeBtn" type="button">Unpause</button>
+          <button class="pill pause-pill exit-pill" id="exitBtn" type="button">Exit</button>
+        </div>
+      </div>
+
+      <div class="pause-overlay" id="finishOverlay" aria-hidden="true">
+        <div class="pause-card finish-card" role="dialog" aria-modal="true" aria-labelledby="finishTitle">
+          <div class="pause-title" id="finishTitle">Well done</div>
+          <div class="pause-text">
+            Taking slow, deep breaths can activate your body’s “rest-and-digest” system, which helps lower stress and
+            calm your nervous system — even if you just do it for a minute or two!
+          </div>
+          <button class="pill pause-pill" id="restartBtn" type="button">Restart</button>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
